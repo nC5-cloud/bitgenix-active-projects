@@ -18,12 +18,12 @@ Projects here are actively being developed and may change frequently.
 2. Create a branch:
 
    ```
-   git checkout -b USN-project-name
+   git checkout -b usn-projectname (keep project folder names in lowercase)
    ```
 3. Create your project folder inside:
 
    ```
-   USN-project-name
+   usn-projectname
    ```
 4. Add your code and documentation
 5. Commit and push:
@@ -31,7 +31,7 @@ Projects here are actively being developed and may change frequently.
    ```
    git add .
    git commit -m "Added project"
-   git push -u origin USN-project-name
+   git push -u origin usn-projectname
    ```
 6. Create a Pull Request
 
@@ -40,7 +40,7 @@ Projects here are actively being developed and may change frequently.
 ## 📂 Project Structure
 
 ```text id="act-struct"
-USN-project-name/
+usn-projectname/
 │
 ├── README.md
 ├── code/
@@ -56,7 +56,7 @@ USN-project-name/
 * All work must be done via Pull Request
 * Work only in your own project folder
 * Do not modify other teams' projects
-* Follow naming format: `USN-project-name`
+* Follow naming format: `usn-projectname`
 * Keep code clean and organized
 * Add proper documentation
 
