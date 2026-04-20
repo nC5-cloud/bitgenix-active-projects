@@ -1,10 +1,10 @@
-# 🔒 BitGenix Active Projects
+# BitGenix Active Projects
 
 This repository contains all **ongoing projects** under development by BitGenix members.
 
 ---
 
-## 🧠 Approach
+## Approach
 
 **Build → Iterate → Improve**
 
@@ -12,7 +12,7 @@ Projects here are actively being developed and may change frequently.
 
 ---
 
-## 🚀 How to Contribute
+## How to Contribute
 
 1. Clone this repository
 2. Create a branch:
@@ -37,7 +37,7 @@ Projects here are actively being developed and may change frequently.
 
 ---
 
-## 📂 Project Structure
+## Project Structure
 
 ```text id="act-struct"
 usn-projectname/
@@ -50,7 +50,7 @@ usn-projectname/
 
 ---
 
-## 📌 Rules
+## Rules
 
 * Do NOT push directly to `main`
 * All work must be done via Pull Request
@@ -62,12 +62,12 @@ usn-projectname/
 
 ---
 
-## 🔐 Note
+## Note
 
 This repository is private and intended for development work only.
 
 ---
 
-## 🎯 Goal
+## Goal
 
 To collaboratively build real-world engineering systems before final deployment.
