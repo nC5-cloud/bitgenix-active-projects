@@ -1,73 +1,48 @@
-# BitGenix Active Projects
+\# BitGenix Active Projects
 
-This repository contains all **ongoing projects** under development by BitGenix members.
 
----
 
-## Approach
+\## Projects
 
-**Build → Iterate → Improve**
 
-Projects here are actively being developed and may change frequently.
 
----
+\### Smart Multi-Sensor Diagnostic System (STM32 Blue Pill)
 
-## How to Contribute
+Located in: projects/multi-sensor-diagnostic-system-stm32
 
-1. Clone this repository
-2. Create a branch:
 
-   ```
-   git checkout -b usn-projectname (keep project folder names in lowercase)
-   ```
-3. Create your project folder inside:
 
-   ```
-   usn-projectname
-   ```
-4. Add your code and documentation
-5. Commit and push:
+Description:
 
-   ```
-   git add .
-   git commit -m "Added project"
-   git push -u origin usn-projectname
-   ```
-6. Create a Pull Request
+A comprehensive embedded diagnostic platform built on the STM32 Blue Pill (STM32F103C8) that integrates multiple digital, analog, and I2C sensors into a unified testing interface. The system features an OLED-based interactive menu, real-time sensor monitoring, and modular plug-and-test architecture for efficient debugging and validation of up to 17 different sensors.
 
----
 
-## Project Structure
 
-```text id="act-struct"
-usn-projectname/
-│
-├── README.md
-├── code/
-├── docs/
-└── images/
-```
+Key Features:
 
----
+\- Multi-sensor integration (Ultrasonic, RFID, DHT, PIR, IR, DS18B20, etc.)
 
-## Rules
+\- I2C-based OLED display (SH1106) with menu navigation
 
-* Do NOT push directly to `main`
-* All work must be done via Pull Request
-* Work only in your own project folder
-* Do not modify other teams' projects
-* Follow naming format: `usn-projectname`
-* Keep code clean and organized
-* Add proper documentation
+\- Real-time sensor data acquisition and visualization
 
----
+\- Modular sensor slots (Analog, I2C, Shared GPIO)
 
-## Note
+\- Built-in wiring guidance system via UI
 
-This repository is private and intended for development work only.
+\- Optimized for 3.3V embedded environments
 
----
 
-## Goal
 
-To collaboratively build real-world engineering systems before final deployment.
+Hardware Platform:
+
+\- STM32F103C8 (Blue Pill)
+
+\- ST-Link V2 programmer
+
+
+
+Use Case:
+
+Ideal for rapid prototyping, embedded system validation, and educational demonstrations involving sensor interfacing on STM32 platforms.
+
